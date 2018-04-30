@@ -41,3 +41,12 @@ Create Git Repository
 
 29/1/2018
 הכנת סרט להגשת דו"ח אלפא
+
+12/3/2018
+Working on Graphic Design of app
+
+27/4/2018
+Creating a staff sos alert- adding a sos button on app so that if one of the staff on site need some emergency help they can notify the server who immediately sends an alert to the nearest available staff.
+
+30/4/2018
+adding speechToText on sos staff alerts. when a nurse presses sos button she can record a message that will show on the staff alert.
