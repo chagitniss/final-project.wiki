@@ -45,10 +45,21 @@ Create Git Repository
 12/3/2018
 Working on Graphic Design of app
 
+20/4/2018
+**Creating Event History page**-
+Creating a page where user can see all previous events
+
+22/4/2018
+**Creating Badge of Acknowledged events**-
+on Event History button creating a red badge with the number of events that are acknowledged but not done yet- so that user pays attention to events that he Acknowledged-Took upon himself but never finished.
+
 27/4/2018
 **Creating a staff sos alert**-
 adding a sos button on app so that if one of the staff on site need some emergency help they can notify the server who immediately sends an alert to the nearest available staff.
 
 30/4/2018 
-**adding speechToText on sos staff alerts**-
+**Adding speechToText on sos staff alerts**-
 when a nurse presses sos button she can record a message that will show on the staff alert.
+5/1/2018 **Creating Filter on Events History**- Creating a filter for getting either all events or only Acknowledged events
+
+**Allowing user to announce event as DONE or REJECTED** by pressing on radio button on Event History page
