@@ -63,3 +63,14 @@ when a nurse presses sos button she can record a message that will show on the s
 5/1/2018 **Creating Filter on Events History**- Creating a filter for getting either all events or only Acknowledged events
 
 **Allowing user to announce event as DONE or REJECTED** by pressing on radio button on Event History page
+
+2/5/2018
+**Creating our own widget**-
+creating a 3 choices chooser widget, in order to let user change event status to 1 out of 3 options: Reject,Acknowledge,Done.
+
+6/5/2018
+**Designing Toolbar on Event History Page**-
+Dividing events to All events and Acknowledged events.
+
+**Creating a new Alert-Missing Resident Event-**
+Creating an alert that appears whenever a resident went out of the facility with the following details: name, last known location, last time he was seen.
