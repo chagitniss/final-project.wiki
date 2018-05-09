@@ -74,3 +74,7 @@ Dividing events to All events and Acknowledged events.
 
 **Creating a new Alert-Missing Resident Event-**
 Creating an alert that appears whenever a resident went out of the facility with the following details: name, last known location, last time he was seen.
+
+8/5/2018
+**Designing "Missing Residents" Alert-** Popping out the alert every x time (configurable).
+**Fixing bug of Event History**- page of only acknowledged events shows all events instead of only acknowledged events. 
