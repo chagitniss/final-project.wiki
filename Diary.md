@@ -84,3 +84,7 @@ Creating an alert that appears whenever a resident went out of the facility with
 
 13/5/2018
 **Added snoozing to alerts**- Alert appears on screen with vibrate and ringtone and snoozes until staff acknowledges/rejects the alert,or till a message from server comes that a different staff acknowledged the alert
+
+14/5/2018
+**Fixing FaceTime bug**- changed screen tonot show the "Connecting" dialog box , and by changing that the disconnect from the tag didn't work.
+working on it.
