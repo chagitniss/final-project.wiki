@@ -78,3 +78,9 @@ Creating an alert that appears whenever a resident went out of the facility with
 8/5/2018
 **Designing "Missing Residents" Alert-** Popping out the alert every x time (configurable).
 **Fixing bug of Event History**- page of only acknowledged events shows all events instead of only acknowledged events. 
+
+10/5/2018
+**Adding create account page**- On the Login page created a link to Create Account page if it's the first time a staff entered the STAFFMATE system.
+
+13/5/2018
+**Added snoozing to alerts**- Alert appears on screen with vibrate and ringtone and snoozes until staff acknowledges/rejects the alert,or till a message from server comes that a different staff acknowledged the alert
