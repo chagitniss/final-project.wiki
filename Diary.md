@@ -88,3 +88,6 @@ Creating an alert that appears whenever a resident went out of the facility with
 14-15/5/2018
 **Fixing FaceTime bug**- changed screen tonot show the "Connecting" dialog box , and by changing that the disconnect from the tag didn't work.
 working on it.
+
+17/5/2018
+**Adding View & Search Resident List**-Adding option to user to view and search list of all residents and their current location.
