@@ -91,3 +91,8 @@ working on it.
 
 17/5/2018
 **Adding View & Search Resident List**-Adding option to user to view and search list of all residents and their current location.
+
+
+22/5/2018
+**Adding Tag configuration ability to STAFFMATE**-
+Adding fancuality of reading the tag by RFID, then connecting to the tag's BLE and configuring it. for example: Defining tag resident as "Restricted" or "Normal" (Depending on his physical condition), Changing tag mode to"Sleep Mode" when u want to save battery life and so on.
