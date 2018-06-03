@@ -99,3 +99,7 @@ Adding fancuality of reading the tag by RFID, then connecting to the tag's BLE a
 
 28/5/2018
 **Changing MQTT connection to be secured and encrypted**
+
+3/6/2018
+**Adding Upload Lists to server from Local Excel file/GD**
+**Adding CRUD from application to DB**
