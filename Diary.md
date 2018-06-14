@@ -103,3 +103,10 @@ Adding fancuality of reading the tag by RFID, then connecting to the tag's BLE a
 3/6/2018
 **Adding Upload Lists to server from Local Excel file/GD**
 **Adding CRUD from application to DB**
+
+5/6/2018
+**Testing CRUD operation**
+7/6/2018-10/6/2018
+**Editing final report**
+12/6/2018
+**Creating short demo**
